@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<title id="t">Apple Music × API Evangelist — capa animada de pesquisa OSINT</title>
+<desc id="d">Banner técnico com rede de pontos, rastreamento luminoso lento e tipografia estável. Ilustração conceitual independente, sem afiliação com a Apple.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#060C19"/><stop offset=".52" stop-color="#101C37"/><stop offset="1" stop-color="#071019"/></linearGradient>
+  <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#35DBDB"/><stop offset=".55" stop-color="#77A8FF"/><stop offset="1" stop-color="#B9A8FA"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#2FC8D7" stop-opacity=".30"/><stop offset="1" stop-color="#2FC8D7" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#90CFEA" stroke-opacity=".10" stroke-width="1"/></pattern>
+  <clipPath id="safe"><rect x="2" y="2" width="1196" height="336" rx="24"/></clipPath>
+</defs>
+<rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+<g clip-path="url(#safe)">
+ <rect width="1200" height="340" fill="url(#grid)"/>
+ <ellipse cx="180" cy="165" rx="240" ry="200" fill="url(#halo)" opacity=".58">
+  <animate attributeName="opacity" values=".38;.7;.38" dur="10s" repeatCount="indefinite"/>
+ </ellipse>
+ <ellipse cx="1040" cy="170" rx="220" ry="180" fill="url(#halo)" opacity=".4"/>
+ <path d="M0 287H1200" stroke="#59B4D1" stroke-opacity=".16"/>
+ <rect x="-210" y="0" width="165" height="340" fill="#66DCF2" opacity=".035">
+  <animate attributeName="x" values="-210;1200" dur="14s" repeatCount="indefinite"/>
+ </rect>
+ <g transform="translate(119 157)">
+  <circle r="89" fill="none" stroke="#42AFC9" stroke-opacity=".35" stroke-width="1.4"/>
+  <circle r="65" fill="none" stroke="#8A9BFF" stroke-opacity=".24" stroke-width="1.5" stroke-dasharray="8 10">
+   <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="41" fill="#0D2745" stroke="url(#accent)" stroke-width="2.5"/>
+  <path d="M-17 18V-12L-2-23L19-15V13L2 24Z" fill="none" stroke="#A3F0FF" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M-2-23V5L19 13M-17-12L-2 5" fill="none" stroke="#A3F0FF" stroke-width="2"/>
+  <circle cx="-17" cy="18" r="3" fill="#73EBF8"/>
+  <circle cx="19" cy="-15" r="3" fill="#B5A6FF"/>
+  <circle cx="2" cy="24" r="3" fill="#73EBF8"/>
+  <circle cx="89" cy="0" r="3" fill="#66D6E4">
+   <animate attributeName="opacity" values=".3;1;.3" dur="6s" repeatCount="indefinite"/>
+  </circle>
+ </g>
+ <g font-family="Arial, Helvetica, sans-serif">
+  <text x="254" y="66" fill="#86C5DF" font-size="16" letter-spacing="4" font-weight="700">DOCUMENTARY INTELLIGENCE / 001</text>
+  <text x="252" y="130" fill="#F5FAFF" font-size="43" font-weight="700" letter-spacing=".2">APPLE MUSIC</text>
+  <text x="253" y="180" fill="#E9F5FF" font-size="36" font-weight="600">× API EVANGELIST</text>
+  <rect x="253" y="203" width="566" height="3" rx="2" fill="#304B66"/>
+  <rect x="253" y="203" width="160" height="3" rx="2" fill="url(#accent)">
+   <animate attributeName="x" values="253;660;253" dur="11s" repeatCount="indefinite"/>
+  </rect>
+  <text x="254" y="240" fill="#A2BBD3" font-size="17" letter-spacing="1.15">PROVENANCE  /  API CATALOG  /  RESEARCH</text>
+  <rect x="254" y="262" rx="9" width="198" height="27" fill="#123C4D" stroke="#2A8B9F" stroke-opacity=".7"/>
+  <circle cx="269" cy="275.5" r="4" fill="#4AE5CB">
+   <animate attributeName="opacity" values=".55;1;.55" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="281" y="280" fill="#C5F4F2" font-size="12" font-weight="700" letter-spacing="1">THIRD-PARTY PROFILE</text>
+  <text x="469" y="280" fill="#829BB5" font-size="12" letter-spacing="1">INDEPENDENT DOCUMENTATION</text>
+  <text x="43" y="321" fill="#6F8FA9" font-size="12" letter-spacing="1.7">OPEN SOURCE  ·  REPRODUCIBLE NOTES  ·  NO AFFILIATION CLAIMED</text>
+ </g>
+ <g fill="none" stroke="#6394C0" stroke-opacity=".34" stroke-width="1.5">
+  <path d="M892 64L990 100L1083 58L1154 116L1080 201L957 194L893 258L1080 281L1157 259"/>
+  <path d="M990 100L957 194L1080 201L1080 281M893 258L957 194L1157 259"/>
+ </g>
+ <g fill="#10283E" stroke="#53D1DE" stroke-width="2">
+  <circle cx="892" cy="64" r="6"/><circle cx="990" cy="100" r="8"/><circle cx="1083" cy="58" r="5"/>
+  <circle cx="1154" cy="116" r="6"/><circle cx="1080" cy="201" r="8"/>
+  <circle cx="957" cy="194" r="6"/><circle cx="893" cy="258" r="5"/>
+  <circle cx="1080" cy="281" r="6"/><circle cx="1157" cy="259" r="5"/>
+ </g>
+ <circle cx="892" cy="64" r="10" fill="none" stroke="#82E7FF" opacity=".45">
+  <animate attributeName="r" values="7;18;7" dur="6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".5;.08;.5" dur="6s" repeatCount="indefinite"/>
+ </circle>
+ <circle r="4" fill="#D0F9FF">
+   <animateMotion dur="15s" repeatCount="indefinite" path="M892 64L990 100L1080 201L1080 281L893 258L957 194L990 100"/>
+ </circle>
+</g>
+<rect x="1.5" y="1.5" width="1197" height="337" rx="22.5" fill="none" stroke="#60B1C9" stroke-opacity=".43" stroke-width="2"/>
+</svg>
