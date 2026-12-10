@@ -2,6 +2,8 @@
 
 # APPLE MUSIC × API EVANGELIST
 
+<a href="./pesquisas/osint-api-evangelist-apple-music-2026-12-10.md"><img src="./assets/apple-music-research-animated.svg" width="100%" alt="Banner animado: Apple Music e API Evangelist — investigação independente de fontes abertas" /></a>
+
 ### Investigação de fontes abertas · APIs · Proveniência · Arquitetura documental
 
 **Dossiê técnico em destaque** | Atualizado em 10/12/2026
