@@ -18,3 +18,4 @@ Documentação técnica impessoal, sem identificação pessoal nos relatórios. 
 - [Levantamento documental — opioides, saúde digital e repositórios](./saude/dossie-fontes-abertas-opioides-2026-12-10.md)
 - [HCUP / CCS multinível — classificação histórica de procedimentos ICD-9-CM](./saude/dossie-hcup-ccs-multinivel-icd9cm-procedimentos-2026-12-10.md)
 - [Ophelia Health — arquitetura assistencial de telemedicina](./saude/ophelia-arquitetura-telemedicina.md)
+- [Achados prioritários — campanhas de apoio e evidência científica](./saude/achados-prioritarios-campanhas-opioides.md)
