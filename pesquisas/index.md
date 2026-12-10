@@ -1,0 +1,16 @@
+# Acervo de pesquisas
+
+Documentação técnica impessoal, sem identificação pessoal nos relatórios. Separar evidências, hipóteses e conclusões; registrar fontes, datas, versões e limitações. Não publicar dados pessoais, credenciais ou material confidencial.
+
+## Categorias
+
+- [osint](./osint/)
+- [ciberseguranca](./ciberseguranca/)
+- [tecnologia](./tecnologia/)
+- [ciencia](./ciencia/)
+- [saude](./saude/)
+- [evidencias](./evidencias/)
+
+## Pesquisas publicadas
+
+- [Apple Music / API Evangelist — dossiê OSINT preliminar](./osint-api-evangelist-apple-music-2026-12-10.md)
