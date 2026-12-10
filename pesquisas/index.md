@@ -17,3 +17,4 @@ Documentação técnica impessoal, sem identificação pessoal nos relatórios. 
 - [Comunicação em saúde — campanha de apoio à dependência de opioides](./saude/campanha-apoio-dependencia-opioides.md)
 - [Levantamento documental — opioides, saúde digital e repositórios](./saude/dossie-fontes-abertas-opioides-2026-12-10.md)
 - [HCUP / CCS multinível — classificação histórica de procedimentos ICD-9-CM](./saude/dossie-hcup-ccs-multinivel-icd9cm-procedimentos-2026-12-10.md)
+- [Ophelia Health — arquitetura assistencial de telemedicina](./saude/ophelia-arquitetura-telemedicina.md)
