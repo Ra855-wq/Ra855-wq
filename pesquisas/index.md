@@ -14,3 +14,4 @@ Documentação técnica impessoal, sem identificação pessoal nos relatórios. 
 ## Pesquisas publicadas
 
 - [Apple Music / API Evangelist — dossiê OSINT preliminar](./osint-api-evangelist-apple-music-2026-12-10.md)
+- [Comunicação em saúde — campanha de apoio à dependência de opioides](./saude/campanha-apoio-dependencia-opioides.md)
